@@ -23,4 +23,4 @@ CISA, CISM, and CRISC are trademarks of ISACA. This workshop is not affiliated w
 
 ## License
 
-Course content is licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0). Educators may copy and adapt it for non-commercial teaching, provided they credit Jiri Jirik, link to the license, and share adaptations under the same license. See [LICENSE](LICENSE).
+Course content is licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0). Educators may copy and adapt it for non-commercial teaching, provided they credit the Education Pathway National Center (EPNC), link to the license, and share adaptations under the same license. See [LICENSE](LICENSE).
