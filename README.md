@@ -8,7 +8,7 @@ Certified Information Systems Auditor prep with audit activities and hands-on la
 |---|---|
 | Audience | Faculty |
 | Format | 5-day workshop |
-| Pages | 41 |
+| Pages | 38 |
 | Last updated | November 2026 |
 
 ## How to use
